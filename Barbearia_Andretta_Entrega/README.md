@@ -15,4 +15,4 @@ Ele também disse que ainda não sabe se os clientes escolheriam pagar pelo apli
 - sistema/index.html: protótipo, acompanhado de seu código. Abra no navegador e utilize dados fictícios.
 - documentacao/Resultados_Testes.txt: resultados dos testes automatizados. A equipe informou que as funções do protótipo foram testadas e funcionam.
 
-O protótipo utiliza armazenamento local no navegador, sem autenticação ou servidor. Avaliar custos e segurança antes do uso com dados reais. As datas do cronograma são estimativas de planejamento.
+O protótipo utiliza armazenamento local no navegador, sem autenticação ou servidor. Avaliar custos e segurança antes do uso com dados reais. As avaliações da disciplina ocorrem em 02/09, 31/10 e 04 e 05/12. A etapa acadêmica prevê testes em 30/11 e validação e avaliação de 01 a 03/12. O ProjectLibre apresenta um cenário de implantação previsto de 02/11 a 02/12/2026.
