@@ -1,0 +1,4 @@
+OK cadastros e edição
+OK agenda e conflito
+OK alteração, confirmação, conclusão, pagamento e total
+OK cancelamento e serialização do histórico
